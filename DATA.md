@@ -1,5 +1,7 @@
 ## csv 파일 공유
 
+레몬에이드 데이터 : [lemonade.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9189218/lemonade.csv)
+
 폐암환자 생존률 데이터 : [ThoraricSurgery.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9188663/ThoraricSurgery.csv)
 
 아이리스 데이터 : [iris.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9188664/iris.csv)
