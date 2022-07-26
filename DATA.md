@@ -1,4 +1,5 @@
-csv 파일
+## csv 파일 공유
+
 폐암환자 생존률 데이터 : [ThoraricSurgery.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9188663/ThoraricSurgery.csv)
 
 아이리스 데이터 : [iris.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9188664/iris.csv)
