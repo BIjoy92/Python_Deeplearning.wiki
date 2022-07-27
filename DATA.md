@@ -6,3 +6,5 @@
 
 아이리스 데이터 : [iris.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9188664/iris.csv)
 
+보스턴 데이터 : [boston.csv](https://github.com/BIjoy92/Python_Deeplearning/files/9194938/boston.csv)
+
